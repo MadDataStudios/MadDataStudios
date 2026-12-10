@@ -1,0 +1,24 @@
+name: Refresh videos and scorecard
+on:
+  schedule:
+    - cron: "17 14 * * *"   # daily
+  workflow_dispatch:
+  push:
+    paths: ["predictions/ledger.csv"]
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/update_readme.py
+        env:
+          YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID }}
+      - name: Commit if changed
+        run: |
+          git config user.name "readme-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "Refresh videos and scorecard" && git push)

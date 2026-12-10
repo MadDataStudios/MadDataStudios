@@ -1,0 +1,5 @@
+date_published,video,event,market,selection,prob,outcome,type,notes
+2022-11-13,backtest,Australian Open 2023,Champion,Novak Djokovic,0.48,1,backtest,"2023 time-machine run (data to Nov 2022)"
+2022-11-13,backtest,Roland Garros 2023,Champion,Novak Djokovic,0.40,1,backtest,"2023 time-machine run"
+2022-11-13,backtest,Wimbledon 2023,Champion,Novak Djokovic,0.61,0,backtest,"2023 time-machine run; Alcaraz won"
+2022-11-13,backtest,US Open 2023,Champion,Novak Djokovic,0.46,1,backtest,"2023 time-machine run"

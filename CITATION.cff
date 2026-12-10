@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Mad Data Studios: sports models behind the videos"
+authors:
+  - family-names: Subramanian
+    given-names: Madhan
+license: MIT
+repository-code: "https://github.com/MadDataStudios/MadDataStudios"
+url: "https://github.com/MadDataStudios"

@@ -1,0 +1,21 @@
+{
+ "n_train": 1440,
+ "n_test": 1120,
+ "base_rate": 0.09583333333333334,
+ "auc_test": 0.894867529417521,
+ "brier_model": 0.059109944967341475,
+ "brier_base": 0.09795634920634921,
+ "scenario_sinner_ao_148_adj_days_off": 0.8504053246317217,
+ "scenario_sinner_after_exhibition_only": 0.8504053246317217,
+ "scenario_active_top_player": 0.030321523136563923,
+ "slam_match_ret_or_wo_rate": 0.04257160162671974,
+ "coef": {
+  "log_days_off": 1.853,
+  "days_off_gt60": 0.096,
+  "days_off_gt120": -0.473,
+  "rets_365": 0.211,
+  "matches_90": -0.086,
+  "log_matches_365": -0.396
+ },
+ "intercept": -5.649709042800983
+}
