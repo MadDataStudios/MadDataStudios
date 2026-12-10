@@ -10,6 +10,7 @@ Every forecast shown in a video goes here **before** the event, then gets its `o
 | `prob` | Model probability, 0–1 |
 | `outcome` | `1` happened, `0` didn't, blank = not yet resolved |
 | `type` | `live` (published before the event) or `backtest` (historical re-run) |
+| `notes` | Model name; AI baselines are logged as `llm:<model>` so my models and the AI models are scored side by side |
 
 The README scorecard (Brier score, log loss, hit rate) is recomputed automatically from this file.
 

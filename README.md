@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/forecasts-scored%20in%20public-E0B04A" alt="Forecasts scored in public">
 </p>
 
-**Mad Data Studios** is a YouTube channel where every video is built on a model I wrote: simulations, rating systems and machine learning applied to sports, economics, entertainment and whatever else the data can explain. This repo is the lab behind the videos: the code, the backtests, and a public record of every prediction I've made, right or wrong.
+**Mad Data Studios** is a YouTube channel where every video is built on something I engineered: statistical models, simulations and machine learning, plus AI systems (LLM evaluations, retrieval-augmented analysts, agents and computer vision), applied to sports, economics, entertainment and whatever else the data can explain. This repo is the lab behind the videos: the code, the backtests, and a public record of every prediction I've made, right or wrong.
 
 ## ▶ Latest videos
 <!-- VIDEOS:START -->
@@ -36,12 +36,13 @@ question ──► data (licensed / open) ──► model ──► backtest vs.
 1. **Backtest first.** A model only makes it on screen if it beats a simple baseline on past seasons it never saw.
 2. **Probabilities, not picks.** Forecasts are shown as chances, with uncertainty.
 3. **Open code, respected data.** Code is MIT-licensed; data is used under each source's terms (see [`docs/data-sources.md`](docs/data-sources.md)).
-4. **No betting odds, no betting advice.**
+4. **AI gets graded too.** When I use an LLM or an agent, it faces the same backtests and the same public ledger as my statistical models.
+5. **No betting odds, no betting advice.**
 
 Methods in more depth: [`docs/methods.md`](docs/methods.md) · Tools I use: [`docs/toolkit.md`](docs/toolkit.md)
 
 ## 👋 About
-I'm Madhan Subramanian, a data scientist who makes videos. I build the models, write and narrate the scripts, and animate the explainers myself (Python, LightGBM, Remotion).
-**Open to roles in data science, sports analytics and ML.** Reach me at [maddatastudios@gmail.com](mailto:maddatastudios@gmail.com) or on [YouTube](https://www.youtube.com/@MadDataStudios).
+I'm Madhan Subramanian, a data scientist and AI engineer who makes videos. I build the models and AI tools, write and narrate the scripts, and animate the explainers myself (Python, LightGBM, PyTorch, open-weight LLMs, Remotion).
+**Open to roles in data science, AI/ML engineering and sports analytics.** Reach me at [maddatastudios@gmail.com](mailto:maddatastudios@gmail.com) or on [YouTube](https://www.youtube.com/@MadDataStudios).
 
 <sub>Model probabilities are for analysis and entertainment. Not betting advice.</sub>
